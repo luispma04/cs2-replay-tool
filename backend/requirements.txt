@@ -1,0 +1,7 @@
+awpy>=2.0.0
+numpy
+polars
+fastapi
+uvicorn[standard]
+pydantic
+scipy

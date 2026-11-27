@@ -1,0 +1,52 @@
+# Python environments and generated files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+build/
+out/
+release/
+*.tsbuildinfo
+.vite/
+coverage/
+
+# Local CS2 demos and regenerated parser cache
+*.dem
+*.dem.gz
+*.dem.bz2
+*.dem.zip
+/demo_cache/
+
+# Secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+*.local
+
+# Logs, editors, and operating-system files
+*.log
+logs/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
